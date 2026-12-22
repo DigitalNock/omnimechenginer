@@ -1,0 +1,1 @@
+Put client logo files here, then add their names to clients in src/data.js
